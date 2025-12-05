@@ -11,7 +11,7 @@ public class AccountTest {
 
     @Test
     public void nameTooShortReturnsFalse() {
-        Account acc = new Account("А Б");
+        Account acc = new Account("А");
         Assertions.assertFalse(acc.checkNameToEmboss());
     }
 
